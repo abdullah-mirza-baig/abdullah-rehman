@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Antonio:wght@100..700&display=swap');
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+
+body {
+  /* background-color: #191d1a; */
+  background-color: #161616;
+  /* background-color: #a4d1a7; */
+  font-family: "Antonio", sans-serif;
+  font-weight: 400;
+}
